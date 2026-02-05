@@ -1,1 +1,6 @@
 # css
+body {
+  background: #111;
+  color: #fff;
+  font-family: sans-serif;
+}
